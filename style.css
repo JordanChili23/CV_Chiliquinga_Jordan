@@ -1,0 +1,527 @@
+/* Tipografía y colores generales */
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #050b13;
+  color: #f7f7f7;
+  padding-top: 72px; /* espacio para el navbar fixed */
+}
+
+/* Navbar */
+.navbar {
+  background: #050b13 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar-brand {
+  letter-spacing: 2px;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  color: #cfd6e1;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #00b4d8;
+}
+
+/* Hero */
+.hero {
+  min-height: calc(100vh - 80px);
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 700;
+}
+
+.hero-name {
+  color: #00b4d8;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.text-accent {
+  color: #00b4d8;
+}
+
+.hero-text {
+  max-width: 32rem;
+  color: #d0d7e2;
+}
+
+/* Redes sociales */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f7f7f7;
+  transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+  background: #00b4d8;
+  border-color: #00b4d8;
+  color: #050b13;
+}
+
+/* Foto y tags flotantes */
+.photo-wrapper {
+  max-width: 380px;
+}
+
+.hero-photo {
+  width: 100%;
+  object-fit: cover;
+  background: #0b1624;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Efecto de zoom al pasar el mouse por la foto */
+.photo-wrapper:hover .hero-photo {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+
+/* Botoncitos flotando */
+.floating-tag {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 1.2rem;
+  border-radius: 999px;
+  background: rgba(9, 24, 40, 0.96);
+  color: #f7f7f7;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  font-size: 0.9rem;
+  backdrop-filter: blur(10px);
+}
+
+/* Posiciones como en la referencia */
+.tag-design {
+  top: 10%;
+  right: -6%;
+}
+
+.tag-code {
+  bottom: 18%;
+  left: -10%;
+}
+
+.tag-ideas {
+  bottom: 8%;
+  right: -6%;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #9aa5b8;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .hero {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .photo-wrapper {
+    max-width: 320px;
+  }
+
+  .tag-design {
+    top: 6%;
+    right: 0;
+  }
+
+  .tag-code {
+    bottom: 20%;
+    left: 0;
+  }
+
+  .tag-ideas {
+    bottom: 5%;
+    right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .floating-tag {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.9rem;
+  }
+}
+
+
+
+/* ABOUT */
+
+/* ---------- ABOUT PAGE ---------- */
+
+.about-page {
+  padding-top: 80px;
+}
+
+/* Encabezado "Sobre mí" */
+.page-header {
+  padding: 4rem 0 2rem;
+}
+
+.page-title {
+  font-size: clamp(2.2rem, 3.4vw, 2.8rem);
+  font-weight: 600;
+}
+
+.page-subtitle {
+  max-width: 720px;
+  color: #cfd6e1;
+  font-size: 0.95rem;
+}
+
+/* Sección principal */
+.about-section {
+  padding-top: 1rem;
+}
+
+.about-title {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-text {
+  color: #cfd6e1;
+  font-size: 0.97rem;
+}
+
+/* Foto lateral */
+.about-photo-wrapper {
+  max-width: 420px;
+}
+
+.about-photo {
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.about-photo-wrapper:hover .about-photo {
+  transform: scale(1.04);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+/* Habilidades */
+.skills-section {
+  padding-bottom: 5rem;
+}
+
+.skill-card {
+  background: #0b1624;
+  border-radius: 1.2rem;
+  padding: 1.75rem 1.5rem;
+  height: 100%;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.skill-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.skill-text {
+  font-size: 0.9rem;
+  color: #cfd6e1;
+}
+
+.skill-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #9aa5b8;
+}
+
+.skill-percentage {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Progress bar */
+.progress {
+  height: 6px;
+  margin-top: 0.5rem;
+  background: #141c29;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar.skill-bar {
+  background: #00b4d8;
+  width: 0; /* empieza en 0 para animar luego */
+  transition: width 1.2s ease-out;
+}
+
+/* Animación de aparición (scroll) – desde la izquierda */
+.reveal {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Animación de aparición desde arriba (para Contacto) */
+.reveal-down {
+  opacity: 0;
+  transform: translateY(-28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-down.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive pequeño */
+@media (max-width: 991.98px) {
+  .about-page {
+    padding-top: 72px;
+  }
+
+  .page-header {
+    padding-top: 3rem;
+  }
+
+  .about-section {
+    padding-top: 0;
+  }
+
+  .about-photo-wrapper {
+    max-width: 360px;
+  }
+}
+
+
+/* ---------- CV PAGE ---------- */
+
+.cv-page {
+  padding-top: 90px;
+}
+
+/* Encabezado "Currículum Vitae" */
+.cv-page .page-header {
+  padding: 3.5rem 0 2.5rem;
+}
+
+.cv-page .page-title {
+  font-size: clamp(2.3rem, 3.5vw, 3rem);
+  font-weight: 600;
+}
+
+.cv-page .page-subtitle {
+  max-width: 900px;
+  color: #cfd6e1;
+  font-size: 0.95rem;
+}
+
+/* Contenedor de cada bloque (Educación, Experiencia, etc.) */
+.cv-column {
+  position: relative;
+}
+
+/* Título de sección (Educación, Experiencia Laboral, etc.) */
+.cv-section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+/* Línea azul debajo del título */
+.cv-section-underline {
+  width: 60px;
+  height: 3px;
+  background: #00b4d8;
+  border-radius: 999px;
+  margin-bottom: 1.5rem;
+}
+
+/* Timeline (línea vertical + círculos) */
+.cv-timeline-item {
+  position: relative;
+  padding-left: 2.4rem;
+  margin-bottom: 1.8rem;
+  border-left: 1px solid rgba(0, 180, 216, 0.3); /* línea azul clara */
+}
+
+/* Circulito azul */
+.cv-timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #050b13;              /* centro oscuro */
+  border: 2px solid #00b4d8;        /* borde azul */
+  transform: translateX(-7px);      /* lo saca un poquito de la línea */
+}
+
+/* Contenido del item */
+.cv-timeline-content {
+  color: #e5ecf5;
+}
+
+.cv-item-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.cv-item-meta {
+  font-size: 0.9rem;
+  color: #9aa5b8;
+  margin-bottom: 0.35rem;
+}
+
+/* Etiqueta azul de fechas */
+.cv-badge {
+  display: inline-block;
+  background: #003f5c;
+  color: #f5f9ff;
+  font-size: 0.8rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 0.3rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Texto de descripción */
+.cv-item-text {
+  font-size: 0.92rem;
+  color: #cfd6e1;
+}
+
+/* Listas de habilidades e idiomas */
+.cv-list {
+  list-style: disc;
+  margin: 0.75rem 0 0 1.2rem;
+  color: #cfd6e1;
+  font-size: 0.95rem;
+}
+
+/* Ajustes responsive */
+@media (max-width: 991.98px) {
+  .cv-page {
+    padding-top: 80px;
+  }
+
+  .cv-page .page-header {
+    padding-top: 3rem;
+  }
+
+  .cv-section-title {
+    font-size: 1.4rem;
+  }
+
+  .cv-timeline-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+
+/* ---------- CONTACT PAGE ---------- */
+
+.contact-page {
+  padding-top: 90px;
+}
+
+.contact-section {
+  padding-bottom: 4rem;
+}
+
+.contact-card {
+  background: #0b1624;
+  border-radius: 1.6rem;
+  padding: 2.5rem 2.2rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+}
+
+.contact-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.contact-intro {
+  color: #cfd6e1;
+  font-size: 0.95rem;
+}
+
+/* Cada fila de info */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Icono circular */
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #001524;
+  color: #00b4d8;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.contact-label {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.contact-text p {
+  color: #cfd6e1;
+  font-size: 0.93rem;
+}
+
+/* Links de redes dentro de contacto */
+.contact-link {
+  font-size: 0.93rem;
+  color: #cfd6e1;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #00b4d8;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+  .contact-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .contact-item {
+    align-items: center;
+  }
+}
